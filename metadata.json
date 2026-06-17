@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Keyboard",
+  "description": "一个富有创意的交互式 3D 像素风复古按键音效键盘。支持按键按压、8-bit 合成声音频反馈、酷炫像素粒子爆炸动画、CRT 显示器终端，以及多种像素皮肤主题和音效预设。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
